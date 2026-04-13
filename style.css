@@ -1,0 +1,179 @@
+*body {
+  padding: 0;
+  font-family: "Times New Roman", Times, serif;
+}
+body {
+  background-color: #0f172a;
+  color: #155ca4;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+.navbar {
+  width: 100%;
+  height: 90px;
+  background-color: silver;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0 20px;
+}
+ul {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+button {
+  height: 60px;
+  padding: 10px;
+  border: 1px seagreen;
+  background-color: transparent;
+  border-radius: 10px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #155ca4;
+  color: white;
+}
+
+.hover {
+  cursor: pointer;
+  color: #f1f5f9;
+  border: 1px solid gray;
+  background-color: rgb(red, green, blue);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-around;
+  text-align: left;
+  padding: 20px;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  border: 1px;
+  gap: 10px;
+  width: 500px;
+  font-style: italic;
+}
+
+.img {
+  width: 500px;
+  height: 500px;
+  border: 1px solid blue;
+}
+
+.contact {
+  display: flex;
+  padding: 10px;
+  border: 1px solid rgb(red, green, blue);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.contacthover {
+  cursor: pointer;
+  color: aqua;
+  border: 1px solid gold;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.h1 {
+  text-align: center;
+  font-weight: bold;
+}
+
+.our-services {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.boxes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  width: 100%;
+  flex-wrap: wrap;
+  margin: auto;
+}
+
+.box {
+  border: 2px solid black;
+  width: 350px;
+  height: 350px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  font-style: italic;
+  font-family: sans-serif;
+  border-radius: 10px;
+  background-color: #1e293b;
+}
+
+.aboutme {
+  margin-top: 5%;
+  margin-bottom: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+.about {
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+  width: 100%;
+}
+
+.about div {
+  width: 50%;
+}
+
+.text-p {
+  width: 500px;
+  margin: 0 auto;
+}
+
+.skills {
+  padding: 20px;
+}
+
+.section {
+  padding: 60px 10%;
+}
+
+.projects {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  justify-content: center;
+}
+
+.my_project {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  width: 90%;
+}
+h6 {
+  text-align: center;
+}
+.project {
+  width: 300px;
+  height: 300px;
+  border: 2px solid green;
+  border-radius: 10px;
+}
